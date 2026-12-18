@@ -4,8 +4,8 @@
 */
 const portfolioConfig = {
   displayName: "",
-  schoolEmail: "",
-  githubProfile: ""
+  schoolEmail: "128acorralguapo@frhsd.com",
+  githubProfile: "Alberto874"
 };
 
 // The main site uses this config when details have been added.
