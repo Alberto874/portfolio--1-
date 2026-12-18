@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Abstract orbit avatar</title><desc id="desc">A colorful illustrated avatar silhouette inside a glowing orbital composition.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#090916"/><stop offset="1" stop-color="#090916"/></radialGradient><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6EF7E2"/><stop offset="1" stop-color="#FF5CC8"/></linearGradient><linearGradient id="halo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D9FF66"/><stop offset="1" stop-color="#FF5CC8"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<circle cx="300" cy="300" r="212" fill="none" stroke="#6EF7E2" stroke-width="2" opacity=".7" transform="rotate(-25 300 300)"/>
+<ellipse cx="300" cy="300" rx="260" ry="95" fill="none" stroke="#FF5CC8" stroke-width="2" opacity=".8" transform="rotate(38 300 300)"/>
+<circle cx="300" cy="300" r="160" fill="none" stroke="#FFF6E7" stroke-width="1" stroke-dasharray="5 12" opacity=".45"/>
+<circle cx="455" cy="188" r="17" fill="#D9FF66"/><circle cx="122" cy="380" r="10" fill="#FF5CC8"/><path d="M443 414l14 14-14 14-14-14z" fill="#6EF7E2"/>
+<path d="M160 547c12-102 74-155 140-155s128 53 140 155" fill="url(#body)" opacity=".95"/>
+<path d="M201 245c0-83 44-139 102-139 66 0 107 60 107 142v77c0 69-48 125-108 125-61 0-101-55-101-125z" fill="#FFF6E7"/>
+<path d="M193 266c-3-112 50-173 116-173 78 0 123 58 111 160-28-6-51-19-71-44-25 30-81 51-156 57z" fill="#090916"/>
+<path d="M230 292c12-10 25-10 37 0M333 292c12-10 25-10 37 0" fill="none" stroke="#090916" stroke-width="8" stroke-linecap="round"/>
+<path d="M278 347c15 12 31 12 46 0" fill="none" stroke="#FF5CC8" stroke-width="8" stroke-linecap="round"/>
+<path d="M300 372v28" stroke="#090916" stroke-width="5" opacity=".18"/>
+<circle cx="174" cy="206" r="13" fill="#FF5CC8"/><circle cx="420" cy="322" r="11" fill="#6EF7E2"/>
+<text x="34" y="52" fill="#FFF6E7" opacity=".6" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">CREATIVE UNIVERSE / 001</text>
+</svg>

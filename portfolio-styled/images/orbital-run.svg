@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Orbital Run game thumbnail</title>
+  <desc id="desc">A neon aqua glider weaving between pink hazards and collecting glowing shards in a deep space scene.</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#25133c"/><stop offset="1" stop-color="#090916"/></radialGradient>
+    <radialGradient id="planet"><stop stop-color="#fff6e7"/><stop offset=".28" stop-color="#ff5cc8"/><stop offset="1" stop-color="#6b1b6c"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <g fill="#fff6e7" opacity=".7"><circle cx="83" cy="90" r="3"/><circle cx="196" cy="180" r="2"/><circle cx="745" cy="84" r="3"/><circle cx="830" cy="290" r="2"/><circle cx="107" cy="450" r="2"/><circle cx="690" cy="500" r="2"/></g>
+  <g transform="translate(650 170) rotate(-22)"><ellipse rx="175" ry="54" fill="none" stroke="#6ef7e2" stroke-width="9" opacity=".8"/><circle r="82" fill="url(#planet)" filter="url(#glow)"/></g>
+  <g fill="#ff5cc8" filter="url(#glow)"><path d="M240 148l22 32-22 32-22-32z"/><path d="M770 380l19 29-19 29-19-29z"/><path d="M135 330l25 36-25 36-25-36z"/></g>
+  <g transform="translate(450 390)" filter="url(#glow)"><path d="M0-82 62 58 0 32-62 58z" fill="#6ef7e2" stroke="#fff6e7" stroke-width="5"/><circle cy="-8" r="17" fill="#ff5cc8"/><path d="M-23 61 0 122 23 61z" fill="#d9ff66"/></g>
+  <path d="M35 510H865" stroke="#6ef7e2" stroke-opacity=".3" stroke-width="2" stroke-dasharray="9 15"/>
+  <text x="48" y="68" fill="#6ef7e2" font-family="Arial,sans-serif" font-size="18" font-weight="bold" letter-spacing="5">ARCADE / 007</text>
+  <text x="48" y="555" fill="#fff6e7" font-family="Arial,sans-serif" font-size="40" font-weight="bold" letter-spacing="2">ORBITAL RUN</text>
+</svg>
